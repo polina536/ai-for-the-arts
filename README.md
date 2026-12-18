@@ -20,8 +20,8 @@ My aim is to demonstrate how AI and programming can be understood and applied by
 
 | Notebook | Assessment criterion | Selected evidence |
 | --- | --- | --- |
-| [Understanding Machine Learning](Understanding_Machine_Learning_Revised-2.ipynb) | **1. Understanding of Machine Learning** | California Housing price estimation using linear regression; Iris flower classification using k-nearest neighbours (KNN); MNIST handwritten digit recognition using a convolutional neural network (CNN). |
-| [Critical Reflection on AI Ethics](Critical_Reflection_on_AI_Ethics-2.ipynb) | **2. Critical Reflection on AI** | Copilot as a learning assistant; algorithmic bias and fairness; consent, remuneration and artistic autonomy; AI art and cultural heritage. |
+| [Understanding Machine Learning](Understanding_Machine_Learning_Revised-2.ipynb) | **1. Understanding of Machine Learning** | California Housing price estimation using linear regression, Iris flower classification using k-nearest neighbours (KNN), MNIST handwritten digit recognition using a convolutional neural network (CNN). |
+| [Critical Reflection on AI Ethics](Critical_Reflection_on_AI_Ethics-2.ipynb) | **2. Critical Reflection on AI** | Copilot as a learning assistant; algorithmic bias and fairness, consent, remuneration and artistic autonomy, AI art and cultural heritage. |
 | [Understanding Programming Concepts](Understanding_Programming_Concepts-2.ipynb) | **3. Understanding of Programming Concepts** | Algorithms and pseudocode, an interactive lost-keys search programme, and text, image and audio processing. |
 
 Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. Evidence, sources and presentation throughout address Criteria 4 and 5: Evidence and Accuracy, and Organisation and Presentation.
