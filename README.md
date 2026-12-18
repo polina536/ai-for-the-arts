@@ -20,11 +20,21 @@ My aim is to demonstrate how AI and programming can be understood and applied by
 
 | Notebook | Assessment criterion | Selected evidence |
 | --- | --- | --- |
+<<<<<<< HEAD
 | [Understanding Machine Learning](Understanding_Machine_Learning_Revised-2.ipynb) | **1. Understanding of Machine Learning** | California Housing price estimation using linear regression; Iris flower classification using k-nearest neighbours (KNN); MNIST handwritten digit recognition using a convolutional neural network (CNN). |
 | [Critical Reflection on AI Ethics](Critical_Reflection_on_AI_Ethics-2.ipynb) | **2. Critical Reflection on AI** | Copilot as a learning assistant; algorithmic bias and fairness; consent, remuneration and artistic autonomy; AI art and cultural heritage. |
 | [Understanding Programming Concepts](Understanding_Programming_Concepts-2.ipynb) | **3. Understanding of Programming Concepts** | Algorithms and pseudocode, an interactive lost-keys search programme, and text, image and audio processing. |
 
 Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. Evidence, sources and presentation throughout address Criteria 4 and 5: Evidence and Accuracy, and Organisation and Presentation.
+=======
+| [Understanding Machine Learning](Understanding_Machine_Learning_Revised-2.ipynb) | **1. Understanding of Machine Learning** | California Housing price estimation using linear regression, Iris flower classification using k-nearest neighbours (KNN), MNIST handwritten digit recognition using a convolutional neural network (CNN). |
+| [Critical Reflection on AI Ethics](Critical_Reflection_on_AI_Ethics-2.ipynb) | **2. Critical Reflection on AI** | Copilot as a programming assistant, algorithmic bias and fairness, consent, remuneration and artistic autonomy, AI art and cultural heritage. |
+| [Understanding Programming Concepts](Understanding_Programming_Concepts-2.ipynb) | **3. Understanding of Programming Concepts** | Algorithms and pseudocode, an interactive lost-keys search programme, and text, image and audio processing. |
+
+Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. 
+
+I have also included notebooks [coding_exercises](coding_exercises.ipynb) and [Machine-Learning-by-Example-from-Start-to-End](Machine-Learning-by-Example-from-Start-to-End.ipynb) as they contain full exercises and reflection. They can also be used as a handbook for people, who want to get onto programming, as they include detailed step by step explanation of applying Python programming concepts and libraries. 
+>>>>>>> 951a1b9b2c1ebf5da138b70e924e87d5e3f431b4
 
 ## Accessing and running the notebooks
 
