@@ -26,7 +26,7 @@ My aim is to demonstrate how AI and programming can be understood and applied by
 
 Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. 
 
-I have also included notebooks [coding_exercises (coding_exercises.ipynb)] and [Machine-Learning-by-Example-from-Start-to-End (Machine-Learning-by-Example-from-Start-to-End.ipynb)] as they contain full exercises and reflection. They can also be used as a handbook for people, who want to get onto programming, as they include detailed step by step explanation of applying Python programming concepts and libraries. 
+I have also included notebooks [coding_exercises] (coding_exercises.ipynb) and [Machine-Learning-by-Example-from-Start-to-End] (Machine-Learning-by-Example-from-Start-to-End.ipynb) as they contain full exercises and reflection. They can also be used as a handbook for people, who want to get onto programming, as they include detailed step by step explanation of applying Python programming concepts and libraries. 
 
 ## Accessing and running the notebooks
 
