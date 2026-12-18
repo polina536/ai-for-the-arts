@@ -24,7 +24,9 @@ My aim is to demonstrate how AI and programming can be understood and applied by
 | [Critical Reflection on AI Ethics](Critical_Reflection_on_AI_Ethics.ipynb) | **2. Critical Reflection on AI** | Copilot as a learning assistant; algorithmic bias and fairness; consent, remuneration and artistic autonomy; AI art and cultural heritage. |
 | [Understanding Programming Concepts](Understanding_Programming_Concepts.ipynb) | **3. Understanding of Programming Concepts** | Algorithms and pseudocode, an interactive lost-keys search programme, and text, image and audio processing. |
 
-Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. Evidence, sources and presentation throughout address Criteria 4 and 5: Evidence and Accuracy, and Organisation and Presentation.
+Readers new to coding may prefer to start with **Understanding Programming Concepts**, then explore **Understanding Machine Learning** and finish with **Critical Reflection on AI Ethics**. 
+
+Notebooks [coding_exercises](coding_exercises.ipynb) and [Machine-Learning-by-Example-from-Start-to-End](Machine-Learning-by-Example-from-Start-to-End.ipynb) are referenced across all three notebooks as they contain full exercises and detailed reflections. I have included them in this repository as they can be useful for creative practitioners as introductory handbooks on basic Python concepts and machine learning libraries.
 
 ## Accessing and running the notebooks
 
